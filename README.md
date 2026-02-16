@@ -1,2 +1,2 @@
-# data_recording_interface
+# data_collection_interface
 A ROS 2 package that takes care of recording bag files
